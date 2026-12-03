@@ -93,7 +93,7 @@ Depois, abra o arquivo `index.html` no navegador (clique duas vezes nele ou use 
 
 ## 🔮 Próximos passos
 
-- [ ] Validar o campo de quantidade (vazio, zero, negativo e acima do limite de 10)
+- [x] Validar o campo de quantidade (vazio, zero, negativo e acima do limite de 10)
 - [ ] Refatorar as três funções de compra em uma única função reutilizável
 - [ ] Guardar o estoque em um objeto JavaScript, em vez de ler da tela
 - [ ] Trocar `alert` por mensagens na própria página
