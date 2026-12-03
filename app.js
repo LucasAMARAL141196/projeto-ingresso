@@ -2,6 +2,16 @@ function comprar() {
     let tipo = document.getElementById('tipo-ingresso');
     let qtd = parseInt(document.getElementById('qtd').value);
 
+    if (isNaN(qtd) || qtd <= 0) {
+        alert('Informe uma quantidade válida!');
+        return;
+    }
+
+    if (qtd > 10) {
+        alert('Você pode comprar no máximo 10 ingressos por vez!');
+        return;
+    }
+
     if(tipo.value == 'pista') {
         comprarPista(qtd);
     } else if(tipo.value == 'superior') {
